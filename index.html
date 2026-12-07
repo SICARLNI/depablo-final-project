@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carl Benedict V. Depablo | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-zinc-950 text-zinc-100 antialiased">
+
+  <header class="sticky top-0 z-50 bg-zinc-950/80 backdrop-blur border-b border-violet-500/20">
+    <nav class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <a href="#hero" class="font-bold text-lg tracking-widest">HOME<span class="text-amber-500">.</span></a>
+      <ul class="flex flex-wrap gap-10 text-sm font-mono">
+        <li><a href="#about" class="hover:text-amber-400 transition-all duration-300 ease">About</a></li>
+        <li><a href="#video" class="hover:text-amber-400 font-mono transition-all duration-300 ease">Intro</a></li>
+        <li><a href="#skills" class="hover:text-amber-400 font-mono transition-all duration-300 ease">Skills</a></li>
+        <li><a href="#projects" class="hover:text-amber-400 font-mono transition-all duration-300 ease">Projects</a></li>
+        <li><a href="#contact" class="hover:text-amber-400 font-mono transition-all duration-300 ease">Contact</a></li>
+        <li><a href="#contact" class="rounded-xl bg-violet-500 w-30 px-3 py-2 text-white font-medium hover:bg-violet-600 hover:scale-105 hover:shadow-lg hover:shadow-violet-600/40 transition-all duration-300">Lets Talk</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="hero" class="relative overflow-hidden">
+      <div class="pointer-events-none absolute -top-32 -right-32 h-96 w-96 rounded-full bg-violet-600/30 blur-3xl"></div>
+      <div class="pointer-events-none absolute -bottom-32 -left-32 h-96 w-96 rounded-full bg-amber-500/20 blur-3xl"></div>
+
+      <div class="relative max-w-5xl mx-auto px-4 py-16 md:py-28 flex flex-col-reverse md:flex-row items-center gap-12">
+        <div class="flex-1 text-center md:text-left">
+          <p class="inline-block font-mono text-xs uppercase tracking-wide text-violet-300 border border-violet-500/40 rounded-full px-3 py-1 mb-6 hover:bg-violet-500/30 transition-all duration-300 ease">
+            Jamindan, Capiz
+          </p>
+          <h1 class="text-5xl md:text-7xl font-bold leading-none mb-6 tracking-wide font-mono">
+            Hi, I'm <span class="text-amber-500 tracking-wide font-mono">Carl Benedict V. Depablo.</span>
+          </h1>
+          <p class="text-xl text-white max-w-md mx-auto md:mx-0 font-mono font-medium">Aspiring Full-Stack Developer</p>
+        </div>
+        <div class="relative">
+          <div class="absolute inset-0 translate-x-3 translate-y-3 rounded-2xl border-2 border-amber-500"></div>
+          <img src="images/profile.jpg" alt="Profile photo of Carl Benedict V. Depablo wearing a white uniform with a university lanyard"
+               class="relative w-56 h-56 md:w-72 md:h-72 rounded-2xl object-cover shadow-2xl shadow-violet-900/50">
+        </div>
+      </div>
+    </section>
+
+    <section id="video" class="border-y border-violet-500/20 bg-zinc-900/60">
+      <div class="max-w-3xl mx-auto px-4 py-16 text-center">
+        <h2 class="text-3xl font-bold mb-2 tracking-wide">Say hi to Carl Benedict V. Depablo</h2>
+        <p class="text-gray-400 mb-8 font-medium font-mono">A quick intro to me and the project I'm showing.</p>
+        <div class="relative w-full aspect-video rounded-xl overflow-hidden border border-violet-500/30 shadow-lg shadow-violet-900/30">
+          <iframe class="absolute inset-0 w-full h-full"
+                  src="vidoes/introvid.mp4"
+                  title="30-second introduction video"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="max-w-3xl mx-auto px-4 py-20">
+      <h2 class="text-3xl font-bold mb-6 font-mono">About Me</h2>
+      <div class="space-y-4 text-zinc-300 leading-relaxed">
+        <p class="font-medium font-mono">I'm from Jamindan, Capiz. Paradise, Home</p>
+        <p class="font-medium font-mono">I'm a BSIT student who builds clean, good-looking websites and apps, and I take a break from the screen to play ball or game.</p>
+        <p class="font-medium font-mono">On the court, I play basketball to stay competitive and keep my focus sharp. Off it, I'm usually gaming, which keeps me curious about how things work. What drives me is building things people enjoy using, and as a BSIT student I want to keep improving until I can build websites and apps that work well for real users.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="border-y border-violet-500/20 bg-zinc-900/60">
+      <div class="max-w-5xl mx-auto px-4 py-20">
+        <h2 class="text-4xl font-bold mb-10 font-mono text-3xl">Skills & Tools</h2>
+        <div class="grid gap-6 md:grid-cols-3">
+          <div class="p-6 rounded-xl border border-violet-500/30 bg-zinc-950">
+            <h3 class="font-semibold text-lg mb-4 text-violet-300 font-mono">Design</h3>
+            <ul class="space-y-2 font-mono text-sm text-zinc-300">
+              <li>Figma</li>
+              <li>Canva</li>
+              <li>Adobe Photoshop</li>
+              <li>Adobe Illustrate</li>
+            </ul>
+          </div>
+          <div class="p-6 rounded-xl border border-violet-500/30 bg-zinc-950">
+            <h3 class="font-semibold text-lg mb-4 text-violet-300">Front-end</h3>
+            <ul class="space-y-2 font-mono text-sm text-zinc-300">
+              <li>Figma</li>
+              <li>Tailwind CSS</li>
+              <li>Javascript</li>
+              <li>React</li>
+              <li>Vue.js</li>
+            </ul>
+          </div>
+          <div class="p-6 rounded-xl border border-violet-500/30 bg-zinc-950">
+            <h3 class="font-semibold text-lg mb-4 text-violet-300">Tools</h3>
+            <ul class="space-y-2 font-mono text-sm text-zinc-300">
+              <li>GitHub</li>
+              <li>Vercel</li>
+              <li>VS. Code</li>
+              <li>Git</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="max-w-5xl mx-auto px-4 py-20">
+      <h2 class="text-4xl font-bold mb-10 font-mono">Projects</h2>
+      <div class="grid gap-8 md:grid-cols-3">
+
+        <article class="group rounded-xl border border-violet-500/30 bg-zinc-900 overflow-hidden hover:border-amber-500 transition">
+          <img src="images/project1.jpg" alt="Screenshot of the car selection project showing cars like the Aston Martin DB10 and Mustang 1969" class="w-full h-44 object-cover">
+          <div class="p-5">
+            <h3 class="font-semibold text-lg mb-1 group-hover:text-amber-400">Grid Photo Design</h3>
+            <p class="font-mono text-xs text-violet-300 mb-3">Role: Programmer</p>
+            <p class="text-gray-300 font-mono font-medium text-sm">𝚃𝚑𝚒𝚜 𝚒𝚜 𝚖𝚢 𝚏𝚒𝚛𝚜𝚝 𝚙𝚛𝚘𝚓𝚎𝚌𝚝 𝚊𝚜 𝚊 𝚜𝚎𝚌𝚘𝚗𝚍 𝚢𝚎𝚊𝚛 𝙱𝚂𝙸𝚃 𝚜𝚝𝚞𝚍𝚎𝚗𝚝</p>
+          </div>
+        </article>
+
+        <article class="group rounded-xl border border-violet-500/30 bg-zinc-900 overflow-hidden hover:border-amber-500 transition">
+          <img src="images/project2.png" alt="Business card design with the CBD logo and contact details" class="w-full h-44 object-cover">
+          <div class="p-5">
+            <h3 class="font-semibold text-lg mb-1 group-hover:text-amber-400">Business Card</h3>
+            <p class="font-mono text-xs text-violet-300 mb-3">Role: Programmer</p>
+            <p class="text-white font-mono text-sm">𝙼𝚢 𝚙𝚎𝚛𝚜𝚘𝚗𝚊𝚕 𝚋𝚞𝚜𝚒𝚗𝚎𝚜𝚜 𝚌𝚊𝚛𝚍 𝚏𝚘𝚛 𝚖𝚢 𝚋𝚞𝚜𝚒𝚗𝚎𝚜𝚜 𝚒𝚗𝚚𝚞𝚒𝚛𝚢</p>
+          </div>
+        </article>
+
+        <article class="group rounded-xl border border-violet-500/30 bg-zinc-900 overflow-hidden hover:border-amber-500 transition">
+          <img src="images/project3.png" alt="Screenshot of [Project 3 name]" class="w-full h-44 object-cover">
+          <div class="p-5">
+            <h3 class="font-semibold text-lg mb-1 group-hover:text-amber-400">Vercel</h3>
+            <p class="font-mono text-xs text-violet-300 mb-3">Role: Hosting and Deployment logs</p>
+            <p class="text-white font-mono text-sm">𝚅𝚎𝚛𝚌𝚎𝚕'𝚜 𝚘𝚠𝚗𝚎𝚛 𝚛𝚘𝚕𝚎 𝚒𝚜 𝚝𝚑𝚎 𝚊𝚌𝚌𝚘𝚞𝚗𝚝 𝚑𝚘𝚕𝚍𝚎𝚛 𝚠𝚑𝚘 𝚒𝚖𝚙𝚘𝚛𝚝𝚜 𝚝𝚑𝚎 𝙶𝚒𝚝𝙷𝚞𝚋 𝚛𝚎𝚙𝚘𝚜𝚒𝚝𝚘𝚛𝚢, 𝚍𝚎𝚙𝚕𝚘𝚢𝚜 𝚝𝚑𝚎 𝚜𝚒𝚝𝚎, 𝚊𝚗𝚍 𝚐𝚎𝚝𝚜 𝚝𝚑𝚎 𝚕𝚒𝚟𝚎 𝚕𝚒𝚗𝚔 𝚏𝚘𝚛 𝚜𝚞𝚋𝚖𝚒𝚜𝚜𝚒𝚘𝚗.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact" class="border-t border-violet-500/20 bg-zinc-900/60">
+      <div class="max-w-3xl mx-auto px-4 py-20 text-center">
+        <h2 class="text-4xl font-mono font-medium mb-4">Let's connect</h2>
+        <p class="text-white font-mono mb-8">Thanks for stopping by! I'm always excited to bring new ideas to life, explore technology, and create something awesome. Feel free to reach out, and let's make something great together!</p>
+        <ul class="flex flex-wrap justify-center gap-4 font-mono text-sm">
+          <li><a href="mailto:benedictcarl70@gmail.com" class="px-4 py-2 rounded-full border border-amber-300 text-amber-400 hover:bg-amber-500 hover:text-zinc-950 transition-all duration-300">Email</a></li>
+          <li><a href="https://github.com/yourusername" class="px-4 py-2 rounded-full border border-violet-300 text-violet-300 hover:bg-violet-500 hover:text-zinc-950 transition duration-300">GitHub</a></li>
+          <li><a href="https://linkedin.com/in/yourusername" class="px-4 py-2 rounded-full border border-violet-300 text-violet-300 hover:bg-violet-500 hover:text-zinc-950 transition duration-300">LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-violet-500/20 py-6 text-center font-mono text-xs text-zinc-500">
+    <p> 2026 Carl Benedict V. Depablo · Jamindan, Capiz</p>
+  </footer>
+
+</body>
+</html>
